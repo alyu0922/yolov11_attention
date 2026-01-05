@@ -1,5 +1,9 @@
+# Ultralytics / YOLO
 runs/
-*.pt
-*.onnx
-*.engine
-*.torchscript
+wandb/
+*.cache
+
+# Python
+__pycache__/
+*.pyc
+.DS_Store
